@@ -14,8 +14,7 @@ dist/
 build/
 *.egg-info/
 
-# Data directories
-data/
+# Data directories (keep ner data)
 logs/
 checkpoints/
 
